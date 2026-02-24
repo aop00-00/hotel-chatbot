@@ -1,0 +1,7 @@
+{
+  "name": "Prueba chatbot hotel",
+  "description": "WhatsApp virtual concierge for Hotel Grand Azure",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
